@@ -24,7 +24,7 @@ C=np.linalg.solve(A,B)
 print(C)
 ```
 ## Output:
-<img width="1288" height="908" alt="image" src="https://github.com/user-attachments/assets/910ab2f7-792d-450d-877a-64678ff0f879" />
+<img width="1494" height="1053" alt="Linear Equations Code Submission Results" src="https://github.com/user-attachments/assets/979e41a0-009c-42e4-b77c-cef53b38fd15" />
 
 ## Result: 
 Thus the solutions for the linear equations are successfully solved using python program
